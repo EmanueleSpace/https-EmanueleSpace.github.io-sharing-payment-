@@ -1,0 +1,252 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    color:#222;
+    min-height:100vh;
+    padding-bottom:100px;
+    transition:.3s;
+}
+
+header{
+    position:sticky;
+    top:0;
+    background:white;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    z-index:100;
+}
+
+#temaButton{
+    position:absolute;
+    right:20px;
+    top:20px;
+    border:none;
+    background:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+#saldo{
+    font-size:42px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+#descrizioneSaldo{
+    color:#666;
+    font-size:18px;
+}
+
+main{
+    margin-top:15px;
+}
+
+#listaSpese{
+    padding:15px;
+}
+
+.spesa{
+    background:white;
+    border-radius:18px;
+    padding:18px;
+    margin-bottom:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    cursor:pointer;
+    transition:.2s;
+}
+
+.spesa:hover{
+    transform:scale(1.01);
+}
+
+.info{
+    display:flex;
+    flex-direction:column;
+}
+
+.descrizione{
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.data{
+    color:gray;
+    font-size:14px;
+}
+
+.importo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.positivo{
+    color:#2e7d32;
+}
+
+.negativo{
+    color:#d32f2f;
+}
+
+#addButton{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+
+    width:70px;
+    height:70px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#2196F3;
+    color:white;
+
+    font-size:42px;
+
+    cursor:pointer;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+    z-index:1000;
+}
+
+#popup{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:2000;
+}
+
+.popup-content{
+
+    width:90%;
+    max-width:400px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+}
+
+.popup-content h2{
+    margin-bottom:20px;
+}
+
+.popup-content label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:7px;
+}
+
+.popup-content input,
+.popup-content select{
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid #d0d0d0;
+
+    font-size:16px;
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:30px;
+}
+
+.buttons button{
+
+    width:46%;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:13px;
+
+    font-size:16px;
+
+    cursor:pointer;
+}
+
+#annulla{
+    background:#bdbdbd;
+    color:white;
+}
+
+#salva{
+    background:#2196F3;
+    color:white;
+}
+
+.hidden{
+    display:none !important;
+}
+
+
+/* ---------- DARK MODE ---------- */
+
+body.dark{
+    background:#121212;
+    color:white;
+}
+
+body.dark header{
+    background:#1d1d1d;
+}
+
+body.dark #descrizioneSaldo{
+    color:#bdbdbd;
+}
+
+body.dark .spesa{
+    background:#222;
+}
+
+body.dark .data{
+    color:#999;
+}
+
+body.dark .popup-content{
+    background:#1d1d1d;
+}
+
+body.dark input,
+body.dark select{
+    background:#2b2b2b;
+    color:white;
+    border:1px solid #444;
+}
+
+body.dark #temaButton{
+    color:white;
+}
